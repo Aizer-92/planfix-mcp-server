@@ -1,9 +1,9 @@
 [project]
 name = "planfix-mcp-server"
-version = "1.0.0"
-description = "MCP Server for Planfix integration"
+version = "1.0.2"
+description = "MCP Server for Planfix integration - Personal Fork"
 authors = [
-    {name = "Your Name", email = "your.email@example.com"}
+    {name = "Reshad Bakirov", email = "aizer1992@gmail.com"}
 ]
 dependencies = [
     "mcp[cli]>=0.4.0",
@@ -29,9 +29,9 @@ dev = [
 ]
 
 [project.urls]
-Homepage = "https://github.com/yourusername/planfix-mcp-server"
-Repository = "https://github.com/yourusername/planfix-mcp-server"
-Issues = "https://github.com/yourusername/planfix-mcp-server/issues"
+Homepage = "https://github.com/Aizer-92/planfix-mcp-server"
+Repository = "https://github.com/Aizer-92/planfix-mcp-server"
+Issues = "https://github.com/Aizer-92/planfix-mcp-server/issues"
 
 [build-system]
 requires = ["hatchling"]

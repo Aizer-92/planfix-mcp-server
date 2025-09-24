@@ -1,0 +1,12 @@
+# Planfix MCP Server Configuration
+# Скопируйте этот файл в .env и заполните ваши данные
+
+# Обязательные параметры
+PLANFIX_ACCOUNT=your-account-name
+PLANFIX_API_KEY=your-api-key
+
+# Опциональные параметры  
+PLANFIX_BASE_URL=https://your-account-name.planfix.ru
+DEBUG=false
+
+

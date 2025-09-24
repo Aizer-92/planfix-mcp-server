@@ -1,0 +1,33 @@
+# MCP Server: Planfix Integration
+
+This project uses a Planfix MCP server for task and project management.
+
+## Available tools:
+- search_tasks: Find tasks by query, project, assignee, or status
+- search_contacts: Search for contacts and companies  
+- get_contact_details: Get detailed information about a contact
+- list_employees: Get list of employees
+- list_files: Get files associated with tasks/projects
+- list_comments: Get comments for tasks/projects
+- list_reports: Get available reports
+- list_processes: Get business processes
+- create_task: Create new tasks
+- create_project: Create new projects
+- add_contact: Add new contacts
+- update_task_status: Update task statuses
+- add_comment: Add comments to tasks
+
+## Server configuration:
+- Command: python -m src.planfix_server
+- Requires PLANFIX_ACCOUNT, PLANFIX_API_KEY environment variables
+- Project path: /Users/bakirovresad/Downloads/Reshad 1/projects/mcp-planfix
+
+## Usage examples:
+- "Найди все активные задачи по проекту 'Разработка сайта'"
+- "Покажи детали контакта с ID 123"
+- "Создай новую задачу 'Тестирование API' в проекте 'Backend'"
+- "Обнови статус задачи 456 на 'Выполнено'"
+
+Use these tools to help with project management, task tracking, and CRM operations.
+
+
